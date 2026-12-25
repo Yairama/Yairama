@@ -151,10 +151,10 @@ def fleet():
                 for z in range(z0, z1 + 1):
                     v[x, y, z] = c
 
-    box(0, 15, 1, 6, 2, 2, INK)
+    box(0, 15, 1, 6, 2, 2, "#453d37")
     for x0 in (1, 11):
         for y0 in (0, 6):
-            box(x0, x0 + 3, y0, y0 + 1, 0, 3, "#2a2521")
+            box(x0, x0 + 3, y0, y0 + 1, 0, 3, "#5a514a")
             for a in (x0, x0 + 3):
                 for z in (0, 3):
                     for y in (y0, y0 + 1):

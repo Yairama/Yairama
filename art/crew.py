@@ -113,7 +113,7 @@ def build(theme):
         for k in range(cols):
             i = r * cols + k
             x = k * cell + (cell - 16 * p) // 2
-            body.append(cat(i, x, y, p, "#8d7f72" if theme != "dark" else None))
+            body.append(cat(i, x, y, p, "#8d7f72" if theme != "dark" else "#6f687c" if CATS[i][1] in (B_, G_) else None))
             n = CATS[i][0]
             body.append(f'<path fill="{t["title"]}" d="{path(n, k * cell + (cell - width(n, f)) / 2, y + 17 * p + 68, f)}"/>')
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Pixel portraits of eight cats in hard hats: Frida, Lara, Ekko, Gaia, Osiris, Ganesha, Caliope and Freyja.">

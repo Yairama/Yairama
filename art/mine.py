@@ -14,16 +14,16 @@ CAT = (4, 1)                 # where Frida sits
 THEMES = {
     "dark": dict(
         waste=["#38322f", "#413a35", "#4a423b"], low="#6e3a29", mid="#a53a26", ore="#CE422B", high="#F5A623", best="#ffd873",
-        road="#8b7765", rock="#4d4a52", snow="#cfd6e4", fur="#2d2a35", title="#f4efe9", sub="#a49a90", line="#F5A623",
+        road="#8b7765", rock="#4d4a52", snow="#cfd6e4", fur="#3a3645", title="#f4efe9", sub="#a49a90", line="#F5A623",
         steel="#7d8590", net="#F5A623", ink="#15120f", sky="#ffffff"),
     "light": dict(
         waste=["#c9bba7", "#d3c6b3", "#ddd1c0"], low="#c58f6c", mid="#cd6843", ore="#CE422B", high="#F5A623", best="#ffdc7d",
-        road="#efe6d8", rock="#a39d9b", snow="#ffffff", fur="#34303c", title="#231d19", sub="#6d6259", line="#CE422B",
+        road="#efe6d8", rock="#a39d9b", snow="#e4eaf3", fur="#34303c", title="#231d19", sub="#6d6259", line="#CE422B",
         steel="#8b929c", net="#CE422B", ink="#231d19", sky="#CE422B"),
     # one phone version that reads on both a white and a black page
     "phone": dict(
         waste=["#574d46", "#61564e", "#6b6057"], low="#7d4632", mid="#ad3f2a", ore="#CE422B", high="#F5A623", best="#ffd873",
-        road="#b09a85", rock="#6c6972", snow="#dfe4ee", fur="#302c39", title="#CE422B", sub="#8f8379", line="#d98a12",
+        road="#b09a85", rock="#6c6972", snow="#dfe4ee", fur="#383443", title="#CE422B", sub="#857a70", line="#c0780c",
         steel="#7d8590", net="#F5A623", ink="#1b1713", sky="#d98a12"),
 }
 
