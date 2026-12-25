@@ -1,6 +1,5 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/svg/mine-dark-phone.svg">
-  <source media="(max-width: 600px)" srcset="art/svg/mine-light-phone.svg">
+  <source media="(max-width: 600px)" srcset="art/svg/mine-phone.svg">
   <source media="(prefers-color-scheme: dark)" srcset="art/svg/mine-dark.svg">
   <img src="art/svg/mine-light.svg" width="100%" alt="Yair Camborda, AI/ML and software tech lead in mining and supply chain. Pixel art of an open-pit copper mine built from blocks: haul trucks drive its spiral ramp, snowy peaks rise behind it, and a mountain-sized black cat watches over the pit.">
 </picture>
@@ -76,12 +75,11 @@ A 3D mine you can fly through while the trucks run. First place at Hackotec, CON
 ## Night shift
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/svg/crew-dark-phone.svg">
-  <source media="(max-width: 600px)" srcset="art/svg/crew-light-phone.svg">
+  <source media="(max-width: 600px)" srcset="art/svg/crew-phone.svg">
   <source media="(prefers-color-scheme: dark)" srcset="art/svg/crew-dark.svg">
   <img src="art/svg/crew-light.svg" width="100%" alt="Pixel portraits of eight cats in hard hats: Frida, Lara, Ekko, Gaia, Osiris, Ganesha, Caliope and Freyja.">
 </picture>
 
 In my house, the cats outnumber the humans. They approve all my pull requests. The mountain with yellow eyes at the top of this page is Frida.
 
-Every picture here is an original SVG, generated from a small block model by the Python in <a href="art">art/</a>. It's day or night in the mine depending on your theme.
+Every picture here is an original SVG, generated from a small block model by the Python in <a href="art">art/</a>. On a big screen, it's day or night in the mine depending on your theme.

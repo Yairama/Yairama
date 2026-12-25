@@ -19,10 +19,8 @@ def save(name, svg):
     print(f"{name:28} {len(svg) / 1024:6.0f} KB")
 
 
-for theme in ("dark", "light"):
-    save(f"mine-{theme}.svg", mine.build(theme, False))
-    save(f"mine-{theme}-phone.svg", mine.build(theme, True))
-    save(f"crew-{theme}.svg", crew.build(theme, False))
-    save(f"crew-{theme}-phone.svg", crew.build(theme, True))
+for theme in mine.THEMES:
+    save(f"mine-{theme}.svg", mine.build(theme))
+    save(f"crew-{theme}.svg", crew.build(theme))
 for name, draw in cores.ALL.items():
     save(f"core-{name}.svg", draw())

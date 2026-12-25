@@ -20,6 +20,11 @@ THEMES = {
         waste=["#c9bba7", "#d3c6b3", "#ddd1c0"], low="#c58f6c", mid="#cd6843", ore="#CE422B", high="#F5A623", best="#ffdc7d",
         road="#efe6d8", rock="#a39d9b", snow="#ffffff", fur="#34303c", title="#231d19", sub="#6d6259", line="#CE422B",
         steel="#8b929c", net="#CE422B", ink="#231d19", sky="#CE422B"),
+    # one phone version that reads on both a white and a black page
+    "phone": dict(
+        waste=["#574d46", "#61564e", "#6b6057"], low="#7d4632", mid="#ad3f2a", ore="#CE422B", high="#F5A623", best="#ffd873",
+        road="#b09a85", rock="#6c6972", snow="#dfe4ee", fur="#302c39", title="#CE422B", sub="#8f8379", line="#d98a12",
+        steel="#7d8590", net="#F5A623", ink="#1b1713", sky="#d98a12"),
 }
 
 
@@ -236,10 +241,10 @@ def stars(t, w, h, n, seed):
     return f'<g fill="{t["sky"]}" opacity=".55">{"".join(out)}</g>'
 
 
-def build(theme, mobile):
-    t = THEMES[theme]
+def build(theme):
+    t, mobile = THEMES[theme], theme == "phone"
     if mobile:
-        W, H, sc = 780, 940, Scene(390, 352, 8, 4, 8)
+        W, H, sc = 780, 966, Scene(390, 352, 8, 4, 8)
     else:
         W, H, sc = 1320, 744, Scene(838, 152)
     h, road = surface()
@@ -300,7 +305,7 @@ def build(theme, mobile):
         sub2 = path("MINING · SUPPLY CHAIN · LIMA", (W - width("MINING · SUPPLY CHAIN · LIMA", 4)) / 2, 902, 4)
         sky = ""
         cursor = (ax + width("YAIR", px) + px, 30, px)
-        st = stars(t, W, 330, 26, 5) if theme == "dark" else ""
+        st = stars(t, W, 330, 26, 5)
     else:
         px = 9
         title = (path("YAIR", 44, 44, px), path("CAMBORDA", 44, 44 + 9 * px, px))
@@ -339,7 +344,7 @@ def build(theme, mobile):
 <ellipse class="glow" cx="{gx:.0f}" cy="{gy:.0f}" rx="{9 * sc.hw:.0f}" ry="{9 * sc.hh:.0f}" fill="url(#g)"/>
 {shovel}
 {"".join(fleet)}
-<path fill="{t["ore"]}" transform="translate({sh:g} {sh:g})" d="{tl}"/><path fill="{t["title"]}" d="{tl}"/>
+<path fill="{shade(t["ore"], 0.55) if mobile else t["ore"]}" transform="translate({sh:g} {sh:g})" d="{tl}"/><path fill="{t["title"]}" d="{tl}"/>
 <path class="cur" fill="{t["high"]}" d="M{cx:g} {cy:g}h{4 * p}v{7 * p}h-{4 * p}z"/>
 <path fill="{t["line"]}" d="{sub}"/><path fill="{t["sub"]}" d="{sub2}"/>
 </svg>

@@ -100,12 +100,12 @@ def ledge(t, x0, y0, w, rows, q, seed):
     return "".join(f'<path fill="{c}" stroke="{c}" stroke-width=".6" d="{"".join(d)}"/>' for c, d in by.items())
 
 
-def build(theme, phone):
-    t = THEMES[theme]
+def build(theme):
+    t, phone = THEMES[theme], theme == "phone"
     cols, cell, p, W, f = (4, 180, 8, 720, 4) if phone else (8, 155, 7, 1240, 3)
     rows = 8 // cols
     rh = 17 * p + (112 if phone else 92)
-    H = rows * rh + 4
+    H = rows * rh + 18
     body = []
     for r in range(rows):
         y = r * rh + 6
@@ -113,7 +113,7 @@ def build(theme, phone):
         for k in range(cols):
             i = r * cols + k
             x = k * cell + (cell - 16 * p) // 2
-            body.append(cat(i, x, y, p, "#8d7f72" if theme == "light" else None))
+            body.append(cat(i, x, y, p, "#8d7f72" if theme != "dark" else None))
             n = CATS[i][0]
             body.append(f'<path fill="{t["title"]}" d="{path(n, k * cell + (cell - width(n, f)) / 2, y + 17 * p + 68, f)}"/>')
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Pixel portraits of eight cats in hard hats: Frida, Lara, Ekko, Gaia, Osiris, Ganesha, Caliope and Freyja.">
