@@ -10,8 +10,8 @@ LOW, MID, ORE, HIGH, BEST, ROAD, STEEL, INK = "#a5694c", "#b8492f", "#CE422B", "
 T = dict(ore=ORE, ink=INK, steel=STEEL)
 
 
-def wrap(label, css, body, w=240, h=220):
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{label}">\n'
+def wrap(label, css, body, w=240, h=240, top=0):
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 {-top} {w} {h}" width="{w}" height="{h}" role="img" aria-label="{label}">\n'
             f'<style>{css}\n@media (prefers-reduced-motion:reduce){{*{{animation-play-state:paused!important}}}}</style>\n{body}\n</svg>\n')
 
 
@@ -38,7 +38,7 @@ def mine_rs():
     b2 = b2.replace('class="c', 'class="k')
     return wrap("A block model with one corner lifting off to show the ore grades inside.",
                 css + c2 + ".up{animation:up 7s ease-in-out infinite}@keyframes up{0%,18%,100%{transform:translateY(0)}45%,75%{transform:translateY(-46px)}}",
-                f'{body}<g class="up">{b2}</g>', h=236)
+                f'{body}<g class="up">{b2}</g>')
 
 
 def vivania():
@@ -74,7 +74,7 @@ def vivania():
             ".r1{animation:r1 14s step-end infinite}.r2{animation:r2 14s step-end infinite}@keyframes r1{0%{opacity:1}52%{opacity:.15}}@keyframes r2{0%{opacity:.15}52%{opacity:1}}")
     body += (f'<g fill="none" stroke="{ORE}" stroke-width="3" stroke-dasharray="3 6"><path class="r1" d="{line("a", "b")}"/><path class="r2" d="{line("a", "c")}"/></g>'
              f'<g class="mv"><g class="fc">{truck(T, 0)}<path class="ld" fill="{ORE}" d="M-12 -15l5 -5h7l4 5z"/></g></g>')
-    return wrap("A haul truck choosing between two shovels and returning to the crusher.", css, body)
+    return wrap("A haul truck choosing between two shovels and returning to the crusher.", css, body, top=16)
 
 
 def sam():
@@ -114,7 +114,7 @@ def sam():
     b = "M-10 14v-24h24M190 -10h24v24M214 190v24h-24M14 214h-24v-24"
     css = ".m{opacity:.5;animation:m 9s linear infinite}@keyframes m{0%{opacity:0}6%,62%{opacity:.5}75%,100%{opacity:0}}"
     return wrap("Broken rock being outlined one fragment at a time, next to a red reference ball.", css,
-                f'<g transform="translate(18 12)">{body}{masks}<path fill="none" stroke="{HIGH}" stroke-width="5" d="{b}"/></g>', h=228)
+                f'<g transform="translate(18 12)">{body}{masks}<path fill="none" stroke="{HIGH}" stroke-width="5" d="{b}"/></g>', top=4)
 
 
 def planning():
@@ -137,7 +137,7 @@ def planning():
     sc.oy = 88
     sc.voxels(v)
     css, body = sc.svg()
-    return wrap("A stepped terrain model cut open to show the ore blocks below it.", css, body)
+    return wrap("A stepped terrain model cut open to show the ore blocks below it.", css, body, top=2)
 
 
 def fleet():
@@ -186,7 +186,7 @@ def fleet():
     css += ".rumble{animation:rb .5s steps(2) infinite}@keyframes rb{50%{transform:translateY(1.5px)}}"
     cx, cy = sc.at(8, 4, 0)
     return wrap("A yellow haul truck made of blocks, loaded with ore.", css,
-                f'<ellipse cx="{cx:.0f}" cy="{cy + 6:.0f}" rx="86" ry="38" fill="#000" opacity=".14"/><g class="rumble">{body}</g>')
+                f'<ellipse cx="{cx:.0f}" cy="{cy + 6:.0f}" rx="86" ry="38" fill="#000" opacity=".14"/><g class="rumble">{body}</g>', top=24)
 
 
 ALL = {"mine-rs": mine_rs, "vivania": vivania, "sam": sam, "planning": planning, "fleet": fleet}

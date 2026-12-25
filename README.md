@@ -21,7 +21,7 @@ I dream in Python and think in Rust.
 
 In geology, the youngest layer sits on top. Same here.
 
-<img align="left" width="120" src="art/svg/core-mine-rs.svg" alt="A block model with one corner lifting off to show the ore grades inside.">
+<img align="left" width="140" src="art/svg/core-mine-rs.svg" alt="A block model with one corner lifting off to show the ore grades inside.">
 
 ### [mine-rs](https://github.com/Yairama/mine-rs)
 
@@ -30,7 +30,7 @@ An open-source SDK for block models: validation, reblocking, grade-tonnage curve
 
 <br clear="left">
 
-<img align="left" width="120" src="art/svg/core-vivania.svg" alt="A haul truck choosing between two shovels and returning to the crusher.">
+<img align="left" width="140" src="art/svg/core-vivania.svg" alt="A haul truck choosing between two shovels and returning to the crusher.">
 
 ### [Vivania](https://github.com/Yairama/vivania)
 
@@ -39,7 +39,7 @@ A mine dispatch simulator where a reinforcement learning agent decides where eac
 
 <br clear="left">
 
-<img align="left" width="120" src="art/svg/core-sam.svg" alt="Broken rock being outlined one fragment at a time, next to a red reference ball.">
+<img align="left" width="140" src="art/svg/core-sam.svg" alt="Broken rock being outlined one fragment at a time, next to a red reference ball.">
 
 ### [SAM Rock Fragmentation](https://github.com/Yairama/SAM-Rock-Fragmentation)
 
@@ -48,7 +48,7 @@ Estimates the P80 of a blast from a photo with Meta's Segment Anything. A red ba
 
 <br clear="left">
 
-<img align="left" width="120" src="art/svg/core-planning.svg" alt="A stepped terrain model cut open to show the ore blocks below it.">
+<img align="left" width="140" src="art/svg/core-planning.svg" alt="A stepped terrain model cut open to show the ore blocks below it.">
 
 ### [Mining Planning Engine](https://github.com/Yairama/MiningPlanningEngineALPHA)
 
@@ -57,7 +57,7 @@ A 3D prototype that draws mine topography from DXF files and turns block data in
 
 <br clear="left">
 
-<img align="left" width="120" src="art/svg/core-fleet.svg" alt="A yellow haul truck made of blocks, loaded with ore.">
+<img align="left" width="140" src="art/svg/core-fleet.svg" alt="A yellow haul truck made of blocks, loaded with ore.">
 
 ### [3D Fleet Management](https://github.com/Yairama/3D-Fleet-management-system)
 
