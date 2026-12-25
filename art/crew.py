@@ -77,12 +77,14 @@ def cat(i, x, y, p, rim):
     t = "".join(f"M{k * p} {r * p}h{p}v{p}h-{p}z" for k, r in TAIL)
     edge = "".join(f"M{k * p} {r * p}h{p}v{p}h-{p}z" for r, k in cells if r < 16)
     stroke = f' stroke="{rim}" stroke-width="{p * 0.7:.1f}" paint-order="stroke"' if rim else ""
+    # a black tail needs its own outline on a dark page
+    tail_stroke = stroke or (f' stroke="#6f687c" stroke-width="{p * 0.7:.1f}" paint-order="stroke"' if tail == B_ else "")
     halo = f'<path fill="{rim}"{stroke} d="{edge}"/>' if rim else ""
     # eyelids match whatever fur is around each eye
     lids = "".join(f'<path fill="{patch.get((7, k0 - 1), coat)}" d="M{k0 * p} {7 * p}h{2 * p}v{2 * p}h{-2 * p}z"/>'
                    f'<path fill="{shade(coat, 0.55) if coat != B_ else "#6d6875"}" d="M{k0 * p} {8 * p}h{2 * p}v{p / 2:g}h{-2 * p}z"/>' for k0 in (3, 11))
     sleepy = ' style="opacity:1;animation:none"' if name == "LARA" else f' style="animation-delay:{-i * 1.7:.1f}s"'
-    return (f'<g transform="translate({x} {y})"><path class="tail" style="animation-delay:{-i * .6:.1f}s;transform-origin:{14 * p}px {15 * p}px" fill="{tail}"{stroke} d="{t}"/>'
+    return (f'<g transform="translate({x} {y})"><path class="tail" style="animation-delay:{-i * .6:.1f}s;transform-origin:{14 * p}px {15 * p}px" fill="{tail}"{tail_stroke} d="{t}"/>'
             f'{halo}{"".join(out)}<g class="lid"{sleepy}>{lids}</g></g>')
 
 
