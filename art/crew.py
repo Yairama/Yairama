@@ -39,9 +39,9 @@ CATS = [
     ("LARA", C_, BLUE, O_, {**box(O_, 5, 6, 1, 4), **box(O_, 5, 6, 11, 14), **box(O_, 2, 4, 1, 1), **box(O_, 2, 4, 14, 14)}),
     ("EKKO", W_, GREEN, G_, {**box(G_, 5, 7, 10, 14), **box(G_, 2, 4, 12, 14), **box(G_, 13, 15, 3, 6)}),
     ("GAIA", W_, "#6b5a3c", W_, {**box(B_, 2, 4, 12, 14), **box(B_, 5, 5, 12, 14)}),
-    ("OSIRIS", G_, AMBER, G_, {**box(W_, 9, 10, 5, 10), **box(W_, 11, 14, 6, 9), **box(W_, 16, 16, 2, 4), **box(W_, 16, 16, 11, 13)}),
-    ("GANESHA", W_, GREEN, B_, {**box(G_, 2, 6, 1, 3), **box(G_, 14, 15, 10, 13)}),
-    ("CALIOPE", W_, AMBER, G_, {**box(G_, 2, 5, 1, 3), **box(G_, 2, 5, 12, 14), **box(O_, 12, 15, 4, 7)}),
+    ("CALIOPE", G_, AMBER, G_, {**box(W_, 9, 10, 5, 10), **box(W_, 11, 14, 6, 9), **box(W_, 16, 16, 2, 4), **box(W_, 16, 16, 11, 13)}),
+    ("OSIRIS", W_, GREEN, B_, {**box(G_, 2, 6, 1, 3), **box(G_, 14, 15, 10, 13)}),
+    ("GANESHA", W_, AMBER, G_, {**box(G_, 2, 5, 1, 3), **box(G_, 2, 5, 12, 14), **box(O_, 12, 15, 4, 7), **box(O_, 5, 5, 6, 9), **box(O_, 6, 6, 7, 8)}),
     ("FREYJA", W_, BLUE, O_, {**box(B_, 2, 6, 1, 4), **box(B_, 2, 4, 12, 14), **box(O_, 5, 6, 12, 14)}),
 ]
 
@@ -116,7 +116,7 @@ def build(theme):
             body.append(cat(i, x, y, p, "#8d7f72" if theme != "dark" else "#6f687c" if CATS[i][1] in (B_, G_) else None))
             n = CATS[i][0]
             body.append(f'<path fill="{t["title"]}" d="{path(n, k * cell + (cell - width(n, f)) / 2, y + 17 * p + 68, f)}"/>')
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Pixel portraits of eight cats in hard hats: Frida, Lara, Ekko, Gaia, Osiris, Ganesha, Caliope and Freyja.">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Pixel portraits of eight cats in hard hats: Frida, Lara, Ekko, Gaia, Caliope, Osiris, Ganesha and Freyja.">
 <style>.tail{{animation:tail 2.8s ease-in-out infinite}}.lid{{opacity:0;animation:lid 6s step-end infinite}}
 @keyframes tail{{0%,100%{{transform:rotate(-4deg)}}50%{{transform:rotate(9deg)}}}}
 @keyframes lid{{0%{{opacity:0}}94%{{opacity:1}}97%{{opacity:0}}}}
