@@ -1,0 +1,1 @@
+Logo shapes, unmodified. `linkedin`, `azure` and `csharp` come from [Devicon](https://github.com/devicons/devicon) (MIT); the rest from [Simple Icons](https://github.com/simple-icons/simple-icons) (CC0). Each brand belongs to its owner. Every other icon in the README is drawn in `../icons.py`.

@@ -1,298 +1,130 @@
-<div align="center">
-
-<!-- Header Banner -->
-<a href="https://www.linkedin.com/in/yairama" target="_blank"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:E28514,50:FF6B35,100:F4A261&height=220&section=header&text=Yair%20Camborda&fontSize=50&fontColor=ffffff&fontAlignY=35&desc=Senior%20AI%20Engineer%20%F0%9F%A4%96%20%7C%20Cat%20Dad%20x8%20%F0%9F%90%B1&descSize=18&descAlignY=55&animation=fadeIn" width="100%" alt="header" /></a>
-
-<!-- Typing SVG -->
-<a href="https://github.com/Yairama">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=E28514&center=true&vCenter=true&multiline=true&width=700&height=80&lines=%F0%9F%91%8B+Hello+there!+Welcome+to+my+corner+of+GitHub;Building+intelligent+systems+%7C+Powered+by+%E2%98%95+%26+%F0%9F%90%B1" alt="Typing SVG" />
-</a>
-
-<br/>
-
-<!-- Social Badges - Orange themed -->
-<a href="https://yairama.dev"><img src="https://custom-icon-badges.demolab.com/badge/🚀_Portfolio-yairama.dev-E28514?style=for-the-badge&labelColor=E28514&logoColor=white" alt="Portfolio"/></a>&nbsp;
-<a href="https://www.linkedin.com/in/yairama"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-Yairama-E28514?style=for-the-badge&logo=linkedin-white&labelColor=E28514&logoColor=white" alt="LinkedIn"/></a>&nbsp;
-<a href="mailto:yairoriginal@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-FF6B35?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1c1917" alt="Email"/></a>&nbsp;
-<a href="https://www.instagram.com/dyairama/"><img src="https://img.shields.io/badge/Instagram-@dyairama-F4A261?style=for-the-badge&logo=instagram&logoColor=white&labelColor=1c1917" alt="Instagram"/></a>
-
-<br/>
-
-<img src="https://img.shields.io/badge/📍_Lima,_Peru-1c1917?style=flat-square&labelColor=1c1917" alt="Location"/>
-<img src="https://img.shields.io/badge/🐱_Proud_dad_of_8_cats-1c1917?style=flat-square&labelColor=1c1917" alt="Cats"/>
-<img src="https://komarev.com/ghpvc/?username=Yairama&style=flat-square&color=E28514&label=Profile+Views" alt="Profile Views"/>
-
-</div>
-
-<!-- Divider -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1c1917,50:E28514,100:1c1917&height=2" width="100%" alt="divider"/>
-
-## 🦀 &nbsp;About Me
-
-```rust
-struct YairCamborda {
-    name:      &'static str,
-    role:      &'static str,
-    location:  &'static str,
-    website:   &'static str,
-    education: Vec<&'static str>,
-    cats:      Vec<&'static str>,  // 🐱 the bosses
-}
-
-impl YairCamborda {
-    fn new() -> Self {
-        Self {
-            name:      "Yair Camborda",
-            role:      "Senior AI Engineer",
-            location:  "Lima, Peru 🇵🇪",
-            website:   "https://yairama.dev",
-            education: vec!["MIT (edX)", "National University of Engineering"],
-            cats:      vec!["Frida", "Lara", "Ekko", "Gaia",
-                            "Osiris", "Ganesha", "Caliope", "Freyja"],
-        }
-    }
-
-    fn current_focus(&self) -> Vec<&str> {
-        vec![
-            "🤖 Multi-Agent AI Systems",
-            "🧠 Deep Learning & Reinforcement Learning",
-            "⚡ ML Pipelines at Scale (Databricks, Spark)",
-            "🦀 High-performance tooling in Rust",
-            "🎮 AI for Simulation & 3D Environments",
-        ]
-    }
-
-    fn fun_facts(&self) -> Vec<&str> {
-        vec![
-            "From $16M production increases to award-winning AI solutions",
-            "I dream in Python and think in Rust 🦀",
-            "My 8 cats are my best rubber-duck debuggers 🐱",
-            "I build AI that makes real-world impact",
-        ]
-    }
-}
-```
-
-<br/>
-
-<!-- Divider -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1c1917,50:E28514,100:1c1917&height=2" width="100%" alt="divider"/>
-
-## 🛠️ &nbsp;Tech Stack
-
-<div align="center">
-
-### 🧠 AI / ML
-
-![Python](https://img.shields.io/badge/Python-E28514?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-E28514?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6B35?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-F4A261?style=for-the-badge&logo=keras&logoColor=white)
-![scikit--learn](https://img.shields.io/badge/Scikit--Learn-E28514?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-FF6B35?style=for-the-badge&logo=jupyter&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-F4A261?style=for-the-badge&logo=opencv&logoColor=white)
-
-### 💻 Languages
-
-![Rust](https://img.shields.io/badge/Rust-E28514?style=for-the-badge&logo=rust&logoColor=white)
-![C++](https://img.shields.io/badge/C++-FF6B35?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-F4A261?style=for-the-badge&logo=openjdk&logoColor=white)
-![Scala](https://img.shields.io/badge/Scala-E28514?style=for-the-badge&logo=scala&logoColor=white)
-![C%23](https://img.shields.io/badge/C%23-FF6B35?style=for-the-badge&logo=csharp&logoColor=white)
-![R](https://img.shields.io/badge/R-F4A261?style=for-the-badge&logo=r&logoColor=white)
-
-### ☁️ Cloud & Data
-
-![Azure](https://img.shields.io/badge/Azure-E28514?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks-FF6B35?style=for-the-badge&logo=databricks&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Spark-F4A261?style=for-the-badge&logo=apachespark&logoColor=white)
-![Hadoop](https://img.shields.io/badge/Hadoop-E28514?style=for-the-badge&logo=apachehadoop&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-FF6B35?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-F4A261?style=for-the-badge&logo=kubernetes&logoColor=white)
-
-### 🗄️ Databases & APIs
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-E28514?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-FF6B35?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-F4A261?style=for-the-badge&logo=mongodb&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-E28514?style=for-the-badge&logo=fastapi&logoColor=white)
-
-### 🎮 Game Dev & 3D
-
-![Godot](https://img.shields.io/badge/Godot-E28514?style=for-the-badge&logo=godotengine&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-FF6B35?style=for-the-badge&logo=unity&logoColor=white)
-![Bevy](https://img.shields.io/badge/Bevy-F4A261?style=for-the-badge&logo=bevy&logoColor=white)
-
-</div>
-
-<br/>
-
-<!-- Divider -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1c1917,50:E28514,100:1c1917&height=2" width="100%" alt="divider"/>
-
-## 🚀 &nbsp;Featured Projects
-
-<div align="center">
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### <a href="https://github.com/Yairama/SAM-Rock-Fragmentation">🔬 SAM Rock Fragmentation</a>
-<a href="https://github.com/Yairama/SAM-Rock-Fragmentation"><img src="https://img.shields.io/github/stars/Yairama/SAM-Rock-Fragmentation?style=for-the-badge&color=E28514&labelColor=1c1917" alt="Stars"/></a>
-
-Computer vision pipeline using **Meta AI's Segment Anything (SAM)** with custom algorithms to compute blasting fragmentation metrics like P80.
-
-`PyTorch` `OpenCV` `Computer Vision` `Segmentation`
-
-</td>
-<td width="50%" valign="top">
-
-### <a href="https://github.com/Yairama/vivania_env">🎮 Vivania - Fleet Optimization</a>
-<a href="https://github.com/Yairama/vivania_env"><img src="https://img.shields.io/github/stars/Yairama/vivania_env?style=for-the-badge&color=E28514&labelColor=1c1917" alt="Stars"/></a>
-
-AI-powered **fleet optimization environment** with reinforcement learning for autonomous vehicle dispatch and route planning.
-
-`Reinforcement Learning` `Simulation` `Python`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### <a href="https://github.com/Yairama/3D-Fleet-management-system">🚛 3D Fleet Management</a>
-<a href="https://github.com/Yairama/3D-Fleet-management-system"><img src="https://img.shields.io/github/stars/Yairama/3D-Fleet-management-system?style=for-the-badge&color=E28514&labelColor=1c1917" alt="Stars"/></a>
-
-Real-time **3D visualization system** for fleet management operations with interactive monitoring and dispatch control.
-
-`3D Graphics` `OpenGL` `Rust` `Real-time`
-
-</td>
-<td width="50%" valign="top">
-
-### <a href="https://github.com/Yairama/mining-deposit-simulation">⛏️ Deposit Simulation</a>
-<a href="https://github.com/Yairama/mining-deposit-simulation"><img src="https://img.shields.io/github/stars/Yairama/mining-deposit-simulation?style=for-the-badge&color=E28514&labelColor=1c1917" alt="Stars"/></a>
-
-**Geostatistical simulation engine** for ore body modeling using advanced interpolation and stochastic methods.
-
-`Geostatistics` `Simulation` `Python` `3D`
-
-</td>
-</tr>
-</table>
-
-<a href="https://github.com/Yairama?tab=repositories">
-  <img src="https://img.shields.io/badge/🔍_See_all_repositories-E28514?style=for-the-badge&labelColor=1c1917" alt="All Repos"/>
-</a>
-
-</div>
-
-<br/>
-
-<!-- Divider -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1c1917,50:E28514,100:1c1917&height=2" width="100%" alt="divider"/>
-
-## 🏆 &nbsp;Highlights
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="25%">
-<img src="https://img.shields.io/badge/💰-$16M-E28514?style=flat-square&labelColor=1c1917" alt="$16M"/><br/>
-<b>Production Impact</b><br/>
-<sub>Real-world value created</sub>
-</td>
-<td align="center" width="25%">
-<img src="https://img.shields.io/badge/🏅-Award_Winner-FF6B35?style=flat-square&labelColor=1c1917" alt="Awards"/><br/>
-<b>Award-Winning AI</b><br/>
-<sub>Recognized solutions</sub>
-</td>
-<td align="center" width="25%">
-<img src="https://img.shields.io/badge/🚀-15+-F4A261?style=flat-square&labelColor=1c1917" alt="Projects"/><br/>
-<b>Major Projects</b><br/>
-<sub>From innumerable ones</sub>
-</td>
-<td align="center" width="25%">
-<img src="https://img.shields.io/badge/🐱-x8-E28514?style=flat-square&labelColor=1c1917" alt="Cats"/><br/>
-<b>Cat Overlords</b><br/>
-<sub>Best debugging partners</sub>
-</td>
-</tr>
-</table>
-
-</div>
-
-<br/>
-
-<!-- Divider -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1c1917,50:E28514,100:1c1917&height=2" width="100%" alt="divider"/>
-
-## 📊 &nbsp;GitHub Activity
-
-<div align="center">
-
-<!-- Contribution Snake -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yairama/Yairama/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yairama/Yairama/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/Yairama/Yairama/output/github-snake-dark.svg" width="100%" />
+  <source media="(max-width: 600px)" srcset="art/svg/mine-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="art/svg/mine-dark.svg">
+  <img src="art/svg/mine-light.svg" width="100%" alt="Yair Camborda, AI/ML and software tech lead in mining and supply chain. Pixel art of an open-pit copper mine built from blocks: haul trucks drive its spiral ramp, snowy peaks rise behind it, and a mountain-sized black cat watches over the pit.">
 </picture>
 
-<br/><br/>
+I build AI for mines and for the supply chains behind them. I'm a mining engineer turned AI/ML and software tech lead, based in Lima, Peru. Right now I'm on assignment as DCP Tech Lead at Minsur, leading the planning and delivery of data, AI and software projects.
 
-<!-- Activity Graph -->
-<a href="https://github.com/Yairama">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Yairama&bg_color=1c1917&color=E28514&line=FF6B35&point=F4A261&area_color=E28514&area=true&hide_border=true&custom_title=🔥%20Contribution%20Graph" width="95%" alt="Activity Graph"/>
-</a>
+I dream in Python and think in Rust.
 
-</div>
+<p>
+  <a href="https://yairama.dev"><img src="art/svg/sign-globe.svg" height="45" alt="yairama.dev"></a>
+  <a href="https://www.linkedin.com/in/yairama"><img src="art/svg/sign-linkedin.svg" height="45" alt="LinkedIn"></a>
+  <a href="https://www.instagram.com/dyairama/"><img src="art/svg/sign-instagram.svg" height="45" alt="Instagram"></a>
+  <a href="mailto:yairoriginal@gmail.com"><img src="art/svg/sign-mail.svg" height="45" alt="Email"></a>
+</p>
 
-<br/>
+## What the work has returned
 
-<!-- Divider -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1c1917,50:E28514,100:1c1917&height=2" width="100%" alt="divider"/>
+<img src="art/svg/icon-robot.svg" width="28" align="absmiddle" alt=""> **Agents:** a graph-based multi-agent architecture that raised analyst productivity by about 80%.
 
-## 🐱 &nbsp;Cat Tax
+<img src="art/svg/icon-ingot.svg" width="28" align="absmiddle" alt=""> **Copper:** machine learning and optimization that contributed to 2% more fine copper, an estimated US$16M.
 
-<div align="center">
+<img src="art/svg/icon-clock.svg" width="28" align="absmiddle" alt=""> **Hours:** redesigned supply workflows that went from 14 hours of effort to 3.
 
-*Because no README is complete without acknowledging the real bosses*
+## Strata
 
-```
-  /\_/\    /\_/\    /\_/\    /\_/\    /\_/\    /\_/\    /\_/\    /\_/\
- ( o.o )  ( -.-)  ( ^.^)  ( o.o )  ( >.< )  ( =.=)  ( o.o )  ( ^.^)
-  > ^ <    > ^ <    > ^ <    > ^ <    > ^ <    > ^ <    > ^ <    > ^ <
- Frida     Lara     Ekko    Gaia   Osiris  Ganesha Caliope  Freyja
-```
+In geology, the youngest layer sits on top. Same here.
 
-> 🧡 *"In my house, the cats outnumber the humans. They approve all my pull requests."*
+<img align="left" width="140" src="art/svg/core-mine-rs.svg" alt="A block model with one corner lifting off to show the ore grades inside.">
 
-</div>
+### [mine-rs](https://github.com/Yairama/mine-rs)
 
-<br/>
+**2026 · Rust, Python**<br>
+An open-source SDK for block models: validation, reblocking, grade-tonnage curves and economics, with a Rust core and a Python API. In alpha.
 
-<!-- Divider -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1c1917,50:E28514,100:1c1917&height=2" width="100%" alt="divider"/>
+<br clear="left">
 
-<div align="center">
+<img align="left" width="140" src="art/svg/core-vivania.svg" alt="A haul truck choosing between two shovels and returning to the crusher.">
 
-### 💬 &nbsp;Let's Connect!
+### [Vivania](https://github.com/Yairama/vivania)
 
-<br/>
+**2022 to 2025 · Python, PPO**<br>
+A mine dispatch simulator where a reinforcement learning agent decides where each truck goes next.
 
-**Got an idea? Want to collaborate? Or just want to see cat pics?** 🐱
+<br clear="left">
 
-<a href="https://yairama.dev">
-  <img src="https://img.shields.io/badge/🚀_Let's_Build_Something_Amazing-E28514?style=for-the-badge&labelColor=1c1917" alt="Let's Connect"/>
-</a>
+<img align="left" width="140" src="art/svg/core-sam.svg" alt="Broken rock being outlined one fragment at a time, next to a red reference ball.">
 
-<br/><br/>
+### [SAM Rock Fragmentation](https://github.com/Yairama/SAM-Rock-Fragmentation)
 
-<sub>💻 Eat, Sleep, Code, Repeat! — with 8 cats on the keyboard 🐾</sub>
+**2023 · Python, PyTorch**<br>
+Estimates the P80 of a blast from a photo with Meta's Segment Anything. A red ball in the shot sets the scale.
 
-<br/><br/>
+<br clear="left">
 
-<!-- Footer Wave -->
-<a href="https://www.linkedin.com/in/yairama" target="_blank"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:E28514,50:FF6B35,100:F4A261&height=120&section=footer" width="100%" alt="footer" /></a>
+<img align="left" width="140" src="art/svg/core-planning.svg" alt="A stepped terrain model cut open to show the ore blocks below it.">
 
-</div>
+### [Mining Planning Engine](https://github.com/Yairama/MiningPlanningEngineALPHA)
+
+**2020 to 2021 · Rust, Vulkan, Metal**<br>
+A 3D prototype that draws mine topography from DXF files and turns block data into cube maps.
+
+<br clear="left">
+
+<img align="left" width="140" src="art/svg/core-fleet.svg" alt="A yellow haul truck made of blocks, loaded with ore.">
+
+### [3D Fleet Management](https://github.com/Yairama/3D-Fleet-management-system)
+
+**2019 · Java, OpenGL**<br>
+A 3D mine you can fly through while the trucks run. First place at Hackotec, CONEIMIN 2019.
+
+<br clear="left">
+
+## Toolbox
+
+**Languages**
+
+<p>
+  <img src="art/svg/tool-python.svg" height="36" alt="Python">
+  <img src="art/svg/tool-rust.svg" height="36" alt="Rust">
+  <img src="art/svg/tool-typescript.svg" height="36" alt="TypeScript">
+  <img src="art/svg/tool-database.svg" height="36" alt="SQL">
+  <img src="art/svg/tool-cplusplus.svg" height="36" alt="C/C++">
+  <img src="art/svg/tool-csharp.svg" height="36" alt="C#">
+</p>
+
+**AI and optimization**
+
+<p>
+  <img src="art/svg/tool-pytorch.svg" height="36" alt="PyTorch">
+  <img src="art/svg/tool-tensorflow.svg" height="36" alt="TensorFlow">
+  <img src="art/svg/tool-loop.svg" height="36" alt="Reinforcement learning">
+  <img src="art/svg/tool-robot.svg" height="36" alt="LLM agents">
+  <img src="art/svg/tool-eye.svg" height="36" alt="Computer vision">
+  <img src="art/svg/tool-route.svg" height="36" alt="Operations research">
+</p>
+
+**Data and MLOps**
+
+<p>
+  <img src="art/svg/tool-azure.svg" height="36" alt="Azure">
+  <img src="art/svg/tool-databricks.svg" height="36" alt="Databricks">
+  <img src="art/svg/tool-apachespark.svg" height="36" alt="Spark">
+  <img src="art/svg/tool-mlflow.svg" height="36" alt="MLflow">
+  <img src="art/svg/tool-kedro.svg" height="36" alt="Kedro">
+  <img src="art/svg/tool-apacheairflow.svg" height="36" alt="Airflow">
+  <img src="art/svg/tool-layers.svg" height="36" alt="dbt">
+  <img src="art/svg/tool-docker.svg" height="36" alt="Docker">
+</p>
+
+**Apps**
+
+<p>
+  <img src="art/svg/tool-fastapi.svg" height="36" alt="FastAPI">
+  <img src="art/svg/tool-react.svg" height="36" alt="React">
+  <img src="art/svg/tool-nodedotjs.svg" height="36" alt="Node.js">
+</p>
+
+## Night shift
+
+<picture>
+  <source media="(max-width: 600px)" srcset="art/svg/crew-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="art/svg/crew-dark.svg">
+  <img src="art/svg/crew-light.svg" width="100%" alt="Pixel portraits of eight cats in hard hats: Frida, Lara, Ekko, Gaia, Osiris, Ganesha, Caliope and Freyja.">
+</picture>
+
+In my house, the cats outnumber the humans. They approve all my pull requests. The mountain with yellow eyes at the top of this page is Frida.
+
+Apart from the brand logos, every picture here is an original SVG, generated by the Python in <a href="art">art/</a>. On a big screen, it's day or night in the mine depending on your theme.
